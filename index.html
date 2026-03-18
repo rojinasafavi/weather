@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherApp - Live Forecast</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for generic icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <div class="container">
+        <header>
+            <h1>WeatherApp</h1>
+            <p>Enter a city to get the current forecast</p>
+        </header>
+
+        <main>
+            <div class="search-box">
+                <input type="text" id="city-input" placeholder="e.g. London, Tokyo, New York..." autocomplete="off">
+                <button id="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+            
+            <div id="error-message" class="error-message hidden">
+                <p>City not found. Please try again.</p>
+            </div>
+
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+            </div>
+
+            <div id="weather-card" class="weather-card hidden">
+                <div class="location-info">
+                    <h2 id="city-name">London</h2>
+                    <p id="country-name">United Kingdom</p>
+                </div>
+                
+                <div class="weather-main">
+                    <div class="weather-icon" id="weather-icon">
+                        <i class="fa-solid fa-cloud-sun"></i>
+                    </div>
+                    <div class="temperature">
+                        <span id="temp-value">22</span>°C
+                    </div>
+                </div>
+
+                <div class="weather-description">
+                    <p id="weather-desc">Partly Cloudy</p>
+                </div>
+
+                <div class="weather-details">
+                    <div class="detail">
+                        <i class="fa-solid fa-droplet"></i>
+                        <div>
+                            <p class="detail-title">Humidity</p>
+                            <p class="detail-value"><span id="humidity">45</span>%</p>
+                        </div>
+                    </div>
+                    <div class="detail">
+                        <i class="fa-solid fa-wind"></i>
+                        <div>
+                            <p class="detail-title">Wind Speed</p>
+                            <p class="detail-value"><span id="wind-speed">12</span> km/h</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
